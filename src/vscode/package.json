@@ -1,0 +1,23 @@
+{
+  "name": "abstractica-theme",
+  "displayName": "Abstractica Theme",
+  "description": "The official Abstractica color theme for Visual Studio Code.",
+  "version": "0.0.1",
+  "publisher": "abstractica",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Abstractica",
+        "uiTheme": "vs-dark",
+        "path": "./themes/abstractica-color-theme.json"
+      }
+    ]
+  }
+}

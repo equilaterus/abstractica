@@ -1,0 +1,19 @@
+# Abstractica TOML sample
+title = "Abstractica"
+version = "1.0.0"
+enabled = true
+retries = 3
+released_at = 2026-08-05T12:00:00-05:00
+
+[palette]
+keyword = "#DC7C57"
+number = "#B5CEA8"
+comment = "#779568"
+
+[[languages]]
+name = "TypeScript"
+extensions = ["ts", "tsx"]
+
+[[languages]]
+name = "Python"
+extensions = ["py"]

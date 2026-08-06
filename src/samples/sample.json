@@ -1,0 +1,15 @@
+{
+  "name": "abstractica-sample",
+  "private": true,
+  "version": "1.0.0",
+  "enabled": true,
+  "retries": 3,
+  "threshold": 0.85,
+  "optionalValue": null,
+  "palette": {
+    "keyword": "#DC7C57",
+    "number": "#B5CEA8",
+    "comment": "#779568"
+  },
+  "languages": ["c", "python", "javascript", "typescript"]
+}

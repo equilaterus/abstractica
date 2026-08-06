@@ -1,0 +1,19 @@
+---
+name: abstractica-sample
+enabled: true
+retries: 3
+threshold: 0.85
+optional_value: null
+
+palette: &palette
+  keyword: "#DC7C57"
+  number: "#B5CEA8"
+  comment: "#779568"
+
+profiles:
+  - name: dark
+    colors: *palette
+  - name: inherited
+    colors:
+      <<: *palette
+      background: "#1D191E" # Inline comment
